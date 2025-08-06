@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Madeleine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Madeleine Tort Dükanı</h1>
+    <nav>
+      <a href="#home">Ana Səhifə</a>
+      <a href="#about">Haqqımızda</a>
+      <a href="#tortlar">Tortlar</a>
+      <a href="#vitrin">Vitrin</a>
+      <a href="#admin">Admin</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <img src="cake-shop.jpg" alt="Tort Dükanı" class="background-img">
+  </section>
+
+  <section id="about">
+    <h2>Haqqımızda</h2>
+    <p>Biz Bakıda yerləşən Madeleine tort dükanıyıq.</p>
+    <p>Ünvan: Nizami küçəsi 123, Bakı</p>
+    <p>Əlaqə: +994 50 123 45 67</p>
+  </section>
+
+  <section id="tortlar">
+    <h2>Tortlar</h2>
+    <div id="cake-list"></div>
+  </section>
+
+  <section id="vitrin">
+    <h2>Vitrin</h2>
+    <div id="showcase-list"></div>
+  </section>
+
+  <section id="admin">
+    <h2>Admin Paneli</h2>
+
+    <h3>Tort əlavə et</h3>
+    <input type="text" id="cake-name" placeholder="Tortun adı">
+    <input type="text" id="cake-price" placeholder="Qiymət">
+    <input type="text" id="cake-img" placeholder="Şəkil linki">
+    <button onclick="addCake()">Əlavə et</button>
+
+    <h3>Vitrin üçün əlavə et</h3>
+    <input type="text" id="showcase-name" placeholder="Məhsulun adı">
+    <input type="text" id="showcase-price" placeholder="Qiymət">
+    <input type="text" id="showcase-img" placeholder="Şəkil linki">
+    <button onclick="addShowcase()">Əlavə et</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
